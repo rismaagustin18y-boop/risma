@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Kami</title>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #fff9fb;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffb6c1;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover, nav a.active {
+            text-decoration: underline;
+        }
+
+        .contact-form {
+            max-width: 400px;
+            margin: 40px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .contact-form label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        .contact-form button {
+            margin-top: 15px;
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #ffb6c1;
+            padding: 10px;
+            color: white;
+        }
+
+        #responseMessage {
+            text-align: center;
+            margin-top: 15px;
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Hubungi Kami</h1>
+        <nav>
+            <a href="INDEX.html">Beranda</a>
+            <a href="gallery.html">Galeri</a>
+            <a href="contactt.html" class="active">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-form">
+            <h2>Kirim Pesan</h2>
+            <form id="contactForm">
+                <label>Nama:</label>
+                <input type="text" id="name" required>
+
+                <label>Email:</label>
+                <input type="email" id="email" required>
+
+                <label>Pesan:</label>
+                <textarea id="message" rows="4" required></textarea>
+
+                <button type="submit">Kirim</button>
+            </form>
+            <p id="responseMessage"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Copy right risma</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const form = document.getElementById("contactForm");
+            const responseMessage = document.getElementById("responseMessage");
+
+            form.addEventListener("submit", (e) => {
+                e.preventDefault();
+                const name = document.getElementById("name").value;
+                responseMessage.textContent = `Terima kasih, ${name}! Pesanmu telah terkirim.`;
+                form.reset();
+            });
+        });
+    </script>
+</body>
+</html>

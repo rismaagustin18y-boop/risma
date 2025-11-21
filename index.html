@@ -1,0 +1,105 @@
+
+<html >
+<head>
+    <title>  Website kami </title>
+        <script>
+            alert("Selamat datang di website kami!");
+        </script>
+    </head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boneka Ceria</title>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #fff9fb;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffb6c1;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover, nav a.active {
+            text-decoration: underline;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero button {
+            background-color: #ff69b4;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .hero button:hover {
+            background-color: #ff1493;
+        }
+        main{
+            padding: 20px;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #ffb6c1;
+            padding: 10px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Boneka Ceria</h1>
+        <nav>
+            <a href="INDEX.html" class="active">Beranda</a>
+            <a href="gallery.html">Galeri</a>
+            <a href="contactt.html">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Selamat Datang di Dunia Boneka!</h2>
+            <p>Temukan berbagai boneka lucu dan menggemaskan yang siap menemanimu setiap hari.</p>
+        </section>
+    </main>
+    <main>
+        <h2 style="color: #ff1493;">Kumpulan boneka</h2>
+        <img src="assets/iniiiiii.jpg" alt="" width="300" height="">
+    </main>
+
+    <footer>
+        <p>&copy; Copy right risma</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const button = document.getElementById("ctaButton");
+            if (button) {
+                button.addEventListener("click", () => {
+                    window.location.href = "gallery.html";
+                });
+            }
+        });
+    </script>
+</body>
+</html>
